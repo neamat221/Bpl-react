@@ -1,0 +1,133 @@
+[{
+        "id": 1,
+        "player_image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Shakib_Al_Hasan_2023_03.jpg/500px-Shakib_Al_Hasan_2023_03.jpg",
+        "player_name": "Shakib Al Hasan",
+        "player_country": "Bangladesh",
+        "playing_role": "All-rounder",
+        "Rating": 9.8,
+        "batting_style": "Left-hand bat",
+        "bowling_style": "Slow left-arm orthodox",
+        "price": 8500000
+    },
+    {
+        "id": 2,
+        "player_image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Jasprit_Bumrah_in_PMO_New_Delhi.jpg/500px-Jasprit_Bumrah_in_PMO_New_Delhi.jpg",
+        "player_name": "Jasprit Bumrah",
+        "player_country": "India",
+        "playing_role": "Bowler",
+        "Rating": 9.8,
+        "batting_style": "Right-hand bat",
+        "bowling_style": "Right-arm fast",
+        "price": 12000000
+    },
+    {
+        "id": 3,
+        "player_image": "https://upload.wikimedia.org/wikipedia/commons/4/43/Babar_azam_2023.jpg",
+        "player_name": "Babar Azam",
+        "player_country": "Pakistan",
+        "playing_role": "Batsman",
+        "Rating": 9.4,
+        "batting_style": "Right-hand bat",
+        "bowling_style": "Right-arm off-break",
+        "price": 9000000
+    },
+    {
+        "id": 4,
+        "player_image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Travis_Head_bowling_at_Perth_Stadium%2C_First_Test_Australia_versus_West_Indies%2C_2_December_2022_03_%28cropped%29.jpg/500px-Travis_Head_bowling_at_Perth_Stadium%2C_First_Test_Australia_versus_West_Indies%2C_2_December_2022_03_%28cropped%29.jpg",
+        "player_name": "Travis Head",
+        "player_country": "Australia",
+        "playing_role": "Batsman",
+        "Rating": 9.3,
+        "batting_style": "Left-hand bat",
+        "bowling_style": "Right-arm off-break",
+        "price": 8800000
+    },
+    {
+        "id": 5,
+        "player_image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Rashid_Khan.jpg/960px-Rashid_Khan.jpg",
+        "player_name": "Rashid Khan",
+        "player_country": "Afghanistan",
+        "playing_role": "Bowler",
+        "Rating": 9.7,
+        "batting_style": "Right-hand bat",
+        "bowling_style": "Right-arm leg-break",
+        "price": 9200000
+    },
+    {
+        "id": 6,
+        "player_image": "https://upload.wikimedia.org/wikipedia/commons/0/01/Jos_Buttler_in_2023.jpg",
+        "player_name": "Jos Buttler",
+        "player_country": "England",
+        "playing_role": "Wicketkeeper-Batsman",
+        "Rating": 9.2,
+        "batting_style": "Right-hand bat",
+        "bowling_style": "N/A",
+        "price": 8700000
+    },
+    {
+        "id": 7,
+        "player_image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Hardik_Pandya_in_PMO_New_Delhi.jpg/500px-Hardik_Pandya_in_PMO_New_Delhi.jpg",
+        "player_name": "Hardik Pandya",
+        "player_country": "India",
+        "playing_role": "All-rounder",
+        "Rating": 9.1,
+        "batting_style": "Right-hand bat",
+        "bowling_style": "Right-arm medium",
+        "price": "8300000"
+    },
+    {
+        "id": 8,
+        "player_image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Kingdom_Kome_co-founders_Kagiso_Rabada_and_Cameron_Scott_at_the_first_private_screening_of_The_Ring_of_Beasts_%28cropped%29.jpg/500px-Kingdom_Kome_co-founders_Kagiso_Rabada_and_Cameron_Scott_at_the_first_private_screening_of_The_Ring_of_Beasts_%28cropped%29.jpg",
+        "player_name": "Kagiso Rabada",
+        "player_country": "South Africa",
+        "playing_role": "Bowler",
+        "Rating": 9.3,
+        "batting_style": "Left-hand bat",
+        "bowling_style": "Right-arm fast",
+        "price": 8900000
+    },
+    {
+        "id": 9,
+        "player_image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Ishan_Kishan.jpg/500px-Ishan_Kishan.jpg",
+        "player_name": "Ishan Kishan",
+        "player_country": "India",
+        "playing_role": "All-rounder",
+        "Rating": 9.0,
+        "batting_style": "Left-hand bat",
+        "bowling_style": "Right-arm off-break",
+        "price": 8500000
+    },
+    {
+        "id": 10,
+        "player_image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Sanju_Samson_in_PMO_New_Delhi.jpg/500px-Sanju_Samson_in_PMO_New_Delhi.jpg",
+        "player_name": "Sanju Samson",
+        "player_country": "India",
+        "playing_role": "Wicket-keeper-batter",
+        "Rating": 9.3,
+        "batting_style": "Right-hand bat",
+        "bowling_style": "Right-arm medium-fast",
+        "price": 11000000
+    },
+    {
+        "id": 11,
+        "player_image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUJjrwMWca1LiFkJeiV0u0Q3B50IhfcSSWmmrSWszqNt2glbfQbMUIlyyAJlzbu3WjlwqythDOZn2dIoXG5k1UEXA8a9OUD-y_UuAcDA&s=10",
+        "player_name": "Tanzid Hasan Tamim",
+        "player_country": "Bangladesh",
+        "playing_role": "All-rounder",
+        "Rating": 8.9,
+        "batting_style": "Left-hand bat",
+        "bowling_style": "Right-arm off-break",
+        "price": 7500000
+    },
+    {
+        "id": 12,
+        "player_image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Prime_Minister_Of_Bharat_Shri_Narendra_Damodardas_Modi_with_Shri_Rohit_Gurunath_Sharma_%28Cropped%29.jpg/500px-Prime_Minister_Of_Bharat_Shri_Narendra_Damodardas_Modi_with_Shri_Rohit_Gurunath_Sharma_%28Cropped%29.jpg",
+        "player_name": "Rohit Sharma",
+        "player_country": "India",
+        "playing_role": "Batsman",
+        "Rating": 9.6,
+        "batting_style": "Right-hand bat",
+        "bowling_style": "Right-arm off-break",
+        "price": 10000000
+    }
+]
